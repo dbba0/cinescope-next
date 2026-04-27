@@ -1,0 +1,29 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.empty {
+  text-align: center;
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.emptyIcon {
+  font-size: 2rem;
+  color: var(--color-text-dim);
+}
+
+.emptyText {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+}
+
+.emptyHint {
+  font-size: 0.85rem;
+  color: var(--color-text-dim);
+}

@@ -1,0 +1,104 @@
+.featured {
+  padding: 80px 24px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.seeAll {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  transition: opacity var(--transition);
+}
+
+.seeAll:hover {
+  opacity: 0.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.genresSection {
+  padding: 0 24px 80px;
+}
+
+.genresSection .section-title,
+.genresSection h2 {
+  margin-bottom: 32px;
+}
+
+.genreGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.genreCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: border-color var(--transition), transform var(--transition);
+  text-decoration: none;
+}
+
+.genreCard:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.genreIcon {
+  font-family: var(--font-display), serif;
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  padding: 6px 10px;
+  border-radius: 4px;
+  line-height: 1;
+}
+
+.genreName {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.genreCount {
+  font-size: 0.7rem;
+  color: var(--color-text-dim);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .genreGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .genreGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

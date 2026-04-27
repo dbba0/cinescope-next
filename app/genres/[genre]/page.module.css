@@ -1,0 +1,43 @@
+.page {
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+  transition: color var(--transition);
+  margin-bottom: 40px;
+}
+
+.back:hover { color: var(--color-text); }
+
+.header {
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 8px;
+}
+
+.count {
+  font-size: 0.85rem;
+  color: var(--color-text-dim);
+  margin-top: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}

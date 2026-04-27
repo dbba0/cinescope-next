@@ -1,0 +1,365 @@
+.page {
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+  transition: color var(--transition);
+  margin-bottom: 40px;
+}
+
+.back:hover {
+  color: var(--color-text);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 48px;
+  align-items: start;
+  margin-bottom: 64px;
+}
+
+.poster {
+  position: relative;
+  aspect-ratio: 2/3;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.posterInitial {
+  font-family: var(--font-display), serif;
+  font-size: 7rem;
+  color: rgba(255, 255, 255, 0.12);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.badgePos {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.genre {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.title {
+  font-family: var(--font-display), serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: var(--color-text-dim);
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.rating {
+  font-family: var(--font-display), serif;
+  font-size: 1.8rem;
+  color: var(--color-accent);
+}
+
+.description {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+  border-left: 2px solid var(--color-accent);
+  padding-left: 16px;
+}
+
+.castBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.castLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+}
+
+.castList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.actor {
+  padding: 4px 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 100px;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border);
+}
+
+.price {
+  font-family: var(--font-display), serif;
+  font-size: 2rem;
+  color: var(--color-text);
+}
+
+.btn {
+  padding: 14px 32px;
+  background: var(--color-accent);
+  color: #0d0d0d;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: var(--radius);
+  transition: opacity var(--transition);
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.btn:disabled {
+  background: var(--color-surface-2);
+  color: var(--color-text-dim);
+  cursor: not-allowed;
+}
+
+/* ── Sections génériques ── */
+.section {
+  border-top: 1px solid var(--color-border);
+  padding-top: 48px;
+  margin-bottom: 48px;
+}
+
+.sectionTitle {
+  font-family: var(--font-display), serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  margin-bottom: 28px;
+}
+
+/* ── Scores critiques ── */
+.scoresGrid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.scoreCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 28px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  min-width: 160px;
+}
+
+.scoreSource {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+}
+
+.scoreValue {
+  font-family: var(--font-display), serif;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--color-text);
+}
+
+/* ── Bande-annonce ── */
+.trailerWrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.trailer {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* ── Où regarder ── */
+.providersBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.providerGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.providerLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+}
+
+.providerList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.provider {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  width: 96px;
+  text-align: center;
+  transition: border-color var(--transition);
+}
+
+.provider:hover {
+  border-color: var(--color-accent);
+}
+
+.providerLogo {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.providerName {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  line-height: 1.3;
+}
+
+.freeBadge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  padding: 2px 6px;
+  background: #4caf50;
+  color: #0d0d0d;
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border-radius: 100px;
+}
+
+.noProviders {
+  font-size: 0.9rem;
+  color: var(--color-text-dim);
+  font-style: italic;
+}
+
+/* ── Films similaires ── */
+.similar {
+  border-top: 1px solid var(--color-border);
+  padding-top: 48px;
+}
+
+.similarTitle {
+  font-family: var(--font-display), serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  margin-bottom: 24px;
+}
+
+.similarGrid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.similarCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition);
+  min-width: 220px;
+}
+
+.similarCard:hover {
+  border-color: var(--color-accent);
+}
+
+.similarName {
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
+.similarRating {
+  font-size: 0.8rem;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .poster {
+    max-width: 280px;
+  }
+}
